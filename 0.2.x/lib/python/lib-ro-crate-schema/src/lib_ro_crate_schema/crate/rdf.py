@@ -37,6 +37,7 @@ def is_type(id: str, type: URIRef) -> Triple:
 
 
 def object_id(id: str) -> URIRef:
+    return URIRef(id)
     return BASE[id]
 
 

@@ -165,7 +165,7 @@ class TypeConverter:
         
         # Handle Pydantic models (reference types)
         if isinstance(python_type, type) and issubclass(python_type, BaseModel):
-            return f"base:{python_type.__name__}"  # Reference to another model
+            return f"{python_type.__name__}"  # Reference to another model
             
         # Look up in type mapping
         return self.TYPE_MAPPING.get(python_type, "xsd:string")

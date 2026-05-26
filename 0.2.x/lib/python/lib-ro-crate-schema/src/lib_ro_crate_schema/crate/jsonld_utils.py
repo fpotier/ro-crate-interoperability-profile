@@ -46,7 +46,6 @@ def get_context(g: Graph) -> dict[str, str]:
         "http://www.w3.org/2002/07/owl#": "owl",
         "http://www.w3.org/2001/XMLSchema#": "xsd",
         "http://openbis.org/": "openbis",
-        "http://example.com/": "base"
     }
     
     # Track which namespaces are actually used

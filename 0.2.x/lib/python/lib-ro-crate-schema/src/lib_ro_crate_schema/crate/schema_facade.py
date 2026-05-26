@@ -173,7 +173,7 @@ class SchemaFacade(BaseModel):
     restrictions: list[Restriction] = Field(default_factory=list)  # Standalone restrictions 
     metadata_entries: list[MetadataEntry] = Field(default_factory=list)
     files: list[dict] = Field(default_factory=list)  # Store file info for later inclusion
-    prefix: str = "base"
+    prefix: str = ""
 
     def model_post_init(self, context: Any) -> None:
         """
